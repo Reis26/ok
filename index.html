@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="formulario.css">
+<html>
+<head>
+<title>Página Teste</title>
+<style>
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    overflow-x: hidden;
+}
+
+header{
+    height: 100px;
+    background-color: black;
+}
+
+.header{
+    max-width: 1140px;
+    height: 100px;
+    display: flex;
+    margin: auto;
+    align-items: center;
+}
+
+.logo{
+width: 100px;
+}
+
+.menu{
+flex: 1;
+display: flex;
+justify-content: flex-end;
+}
+
+.logoimg{
+    width: 80px;
+    height: 80px;
+    background-color: #b28756;
+    border-radius: 40px;
+}
+
+.menu ul,
+.menu li{
+    list-style: none;
+}
+
+.menu ul{
+    display: flex;
+}
+
+.menu li a{
+    color: white;
+    text-transform: uppercase;
+    font-weight: 600;
+    text-decoration: none;
+    display: flex;
+    padding-left: 10px;
+    padding-right: 10px;
+    height: 100px;
+    align-items: center;
+    border-bottom: 5px solid transparent;
+    transition: all ease 0.3s;
+    
+}
+
+.menu li a:hover{
+  border-bottom: 5px solid #b28756 ;
+}
+
+.menu .active a{
+ border-bottom: 5px solid #b28756;
+ color: #ccc;
+}
+
+.banner{
+    height:calc(100vh - 100px);
+    background-color: #333;
+    overflow: hidden;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-image: url(../imagens/complementos/bg.jpg);
+}
+
+.banner .sliders{
+    width: 300vw;
+    height: 100%;
+    display: flex;
+    transition: all ease 0.5s;
+}
+
+.banner .slide1,
+.slide{
+    width: 100vw;
+    height: 100%;
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 30px;
+    color: #fff;
+}
+
+.slidearea{
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    color: #fff;
+    align-items: center;
+}
+
+.banner h1{
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 50px;
+    color: #fff;
+}
+
+.banner h1 span{
+    color: #b28756;
+}
+
+.banner h2{
+    margin-top: 20px;
+    color: #fff;
+    font-size: 25px;
+}
+
+.button{
+    display: linline-block;
+    background-color: #b28756;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 10px 30px;
+    margin-top: 30px;
+    border-radius: 20px;
+}
+
+.banner .slide-pointers{
+    width: 100%;
+    height: 20px;
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99;
+}
+
+.banner .pointer{
+    width: 15px;
+    height: 15px;
+    border: 2px solid #b28756;
+    border-radius: 8px;
+    margin-left: 5px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+.banner .pointer.active{
+    background-color: #b28756;
+}
+
+.default{
+    padding-bottom: 50px;
+    padding-top: 50px;
+}
+
+.default .section-title,
+.section-desc{
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.default .section-title{
+    font-size: 20px;
+}
+
+.default .section-desc{
+    font-size: 12px;
+    color: #ccc;
+    margin-top: 10px;
+    margin-bottom: 40px;
+}
+
+.default .section-body{
+    margin: auto;
+    max-width: 1140px;
+}
+
+.default.light{
+    background-color: #f7f7f7;
+}
+
+.default.light .section-title,
+.default.light .section-body{
+    color: #000;
+}
+
+.default.dark{
+    background-color: #000;
+}
+
+.default.dark .section-title,
+.default.dark .section-body{
+    color: white;
+}
+
+/*spaceeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee*/
+
+.section-aboutus{
+    display: flex;
+}
+
+.section-aboutus .section-aboutus--left{
+    flex: 1;
+}
+
+.section-aboutus--left p{
+    font-size: 14px;
+    line-height: 25px;
+}
+
+.section-aboutus--right{
+    width: 520px;
+    text-align: center;
+}
+.section-aboutus--right img{
+    width: 480px;
+    box-shadow: 0px 5px 10px #333;
+}
+</style>
+</head>
+<body>
+<header>
+    <h1>Steel Ball Run</h1>
+    <div class="logo-area">
+        <img src="images/Logo_Steel_Ball_Run.png" alt="Steel Ball Run">
+    </div>
+</header>
+<main>
+    <p></p>
+</main>
+
+<div class="container">
+        
+        <h1>Steel Ball Run (スティール・ボール・ラン Sutīru Bōru Ran)</h1>
+
+        <p>
+            **Steel Ball Run** é a sétima parte da aclamada série de mangá japonesa *JoJo's Bizarre Adventure*, escrita e ilustrada por Hirohiko Araki.
+        </p>
+
+        <h2>Detalhes da Publicação</h2>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Detalhe</th>
+                    <th>Informação</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Serialização</td>
+                    <td>Inicialmente na <span class="sinopse-detalhe">Weekly Shōnen Jump</span> (2004) e posteriormente na <span class="sinopse-detalhe">Ultra Jump</span> (2005 e 2011).</td>
+                </tr>
+                <tr>
+                    <td>Período de Publicação</td>
+                    <td>2004 a 2011.</td>
+                </tr>
+                <tr>
+                    <td>Continuidade</td>
+                    <td>Descreve uma <span class="sinopse-detalhe">nova continuidade</span> além das Partes 1-6 da série original.</td>
+                </tr>
+                <tr>
+                    <td>Recursos</td>
+                    <td>Além dos <span class="sinopse-detalhe">Stands</span>, a história é marcada por muitas referências à série original.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Sinopse</h2>
+        
+        <p>
+            Ambientado nos <span class="sinopse-detalhe">Estados Unidos em 1890</span>, a história segue:
+        </p>
+
+        <ul>
+            <li>
+                **Johnny Joestar:** Um ex-jóquei que se encontra paraplégico.
+            </li>
+            <li>
+                **Gyro Zeppeli:** Mestre em uma arte mística chamada <span class="sinopse-detalhe">Spin</span>.
+            </li>
+        </ul>
+
+        <p>
+            Ambos competem com um grande número de outros na <span class="sinopse-detalhe">corrida Steel Ball Run</span>: uma corrida louca pela América por um grande prêmio de <span class="valor-premio">50 milhões de dólares</span>.
+        </p>
+
+    </div>
+    <div class="container">
+        
+        <div class="personagem-perfil">
+            
+            <div class="personagem-imagem">
+                <img src="images/800px-Johnny_Joestar_Infobox_Manga.png" alt="Ilustração do personagem Johnny Joestar, protagonista de Steel Ball Run.">
+            </div>
+            
+            <div class="personagem-info">
+                <h2>Johnny Joestar</h2>
+                <p class="nome-japones">
+                    ジョニィ・ジョースター (Jonyi Jōsutā) | Nome de Nascimento: ジョナサン・ジョースター (Jonasan Jōsutā)
+                </p>
+                <p>
+                    **Protagonista** da sétima parte de *JoJo's Bizarre Adventure*, **Steel Ball Run**, e o <span class="sinopse-detalhe">sétimo JoJo</span> da série. Ele também aparece como um personagem póstumo na Parte 8, *JoJolion*.
+                </p>
+                <p>
+                    Um antigo **prodígio de corrida-a-cavalo** que se tornou um **paraplégico**, Johnny participa da corrida SBR para descobrir o segredo por trás das Bolas de Aço de Gyro Zeppeli, elas sendo a única coisa capaz de curar suas pernas.
+                </p>
+                <p>
+                    Durante o curso da corrida, Johnny se torna tanto um usuário de <span class="sinopse-detalhe">Spin</span> quanto de <span class="sinopse-detalhe">Stand</span> quando ele adquire o poderoso **Tusk**.
+                </p>
+            </div>
+            
+        </div>
+        
+    </div>
+    <div class="container">
+    
+    <div class="personagem-perfil">
+        
+        <div class="personagem-imagem">
+            <img src="images/Gyro_Zeppeli_Manga.png" alt="Ilustração do personagem Gyro Zeppeli, deuteragonista de Steel Ball Run.">
+        </div>
+        
+        <div class="personagem-info">
+            <h2>Gyro Zeppeli</h2>
+            <p class="nome-japones">
+                ジャイロ・ツェペリ (Jairo Tseperi) | Nome de Nascimento: ユーリウス・カイザー・ツェペリ (Yūriusu Kaizā Tseperi)
+            </p>
+            <p>
+                **Deuteragonista** da sétima parte de *JoJo's Bizarre Adventure*, **Steel Ball Run**.
+            </p>
+            <p>
+                Gyro é um <span class="sinopse-detalhe">mestre do Spin</span> e um executor vindo do **Reino de Nápoles**. Ele participa da corrida Steel Ball Run para ganhar **anistia** para uma criança que ele foi ordenado a matar.
+            </p>
+            <p>
+                As armas de Gyro são suas <span class="sinopse-detalhe">Bolas de Aço especiais</span> que produzem e manipulam o Spin. O aperfeiçoamento dessa arte mais tarde permite que ele tenha acesso ao Stand **Ball Breaker**.
+            </p>
+        </div>
+        
+    </div>
+</div>
+<div class="container">
+    
+    <div class="personagem-perfil">
+        
+        <div class="personagem-imagem">
+            <img src="images/Valentine_Normal_Infobox_Manga.png" alt="Ilustração do personagem Funny Valentine, antagonista principal de Steel Ball Run.">
+        </div>
+        
+        <div class="personagem-info">
+            <h2>Funny Valentine</h2>
+            <p class="nome-japones">
+                ファニー・ヴァレンタイン (Fanī Varentain)
+            </p>
+            <p>
+                É o **antagonista principal** da sétima parte de *JoJo's Bizarre Adventure*, **Steel Ball Run**, e o sexto antagonista principal da série.
+            </p>
+            <p>
+                Funny Valentine é o **23° Presidente dos Estados Unidos** e a verdadeira mente por trás da corrida Steel Ball Run. Ele assiste a competição por trás das cortinas e espera juntar o **Cadáver Santo** como meio de promover as ambições dos Estados Unidos.
+            </p>
+            <p>
+                Valentine é um usuário de Stand, portando o poderoso **Dirty Deeds Done Dirt Cheap** (D4C) e sua habilidade de viajar por universos paralelos. Ele mais tarde desbloqueia a ainda mais poderosa habilidade **D4C Love Train**.
+            </p>
+        </div>
+        
+    </div>
+    
+</div>
+<footer>
+        <div class="footer-content">
+            <p>&copy; 2025 - Steel Ball Run Fandom. Todos os direitos reservados. | Desenvolvido com HTML & CSS.</p>
+            
+            <div class="footer-links">
+                <a href="#topo">Voltar ao Topo</a>
+                <a href="mailto:contato@exemplo.com">Contato</a>
+            </div>
+            
+            <div class="social-icons">
+                <a href="#" target="_blank">Facebook</a>
+                <a href="#" target="_blank">Twitter</a>
+                <a href="#" target="_blank">Instagram</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
